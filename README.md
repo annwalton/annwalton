@@ -179,19 +179,4 @@ Central web platform for the Innovation & Entrepreneurship Development Cell to m
 </p>
 
 ---
-
-### 🤝 Let's Connect
-
-<p align="center">
-I'm actively looking for opportunities in <b>Data Analytics, Data Engineering, Cloud Engineering, or Full Stack Development</b>.
-Open to internships, entry-level roles, and collaborative projects — feel free to reach out!
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ann-mary-walton"><img src="https://img.shields.io/badge/Let's_Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:annmarywalton@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,100:8E2DE2&height=100&section=footer" width="100%"/>
-
 </div>
