@@ -22,7 +22,7 @@
 🔭 Currently finishing my final year in **Computer Science (B.Tech)**
 🎯 Aiming for roles in **Data Analytics · Data Engineering · Cloud Engineering · Full Stack Development**
 ☁️ AWS Cloud Practitioner certified
-📚 Leveling up in **Cloud Architecture, Advanced SQL, System Design**
+📚 Leveling up in **Cloud Architecture, Advanced SQL**
 💬 Ask me about **dashboards, SQL queries, or React**
 🤝 Actively contributing to hackathons and campus tech initiatives (IEDC)
 📊 Fun fact: I turn messy spreadsheets into stories
