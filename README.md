@@ -165,11 +165,11 @@ Central web platform for the Innovation & Entrepreneurship Development Cell to m
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=annwalton&theme=react-dark&hide_border=true&bg_color=0D1117&color=8E2DE2&line=4A00E0&point=ffffff" width="90%"/>
+  <img src="https://ghchart.rshah.org/8E2DE2/annwalton" width="90%"/>
 </p>
 
 ---
 
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A00E0,100:8E2DE2&height=100&section=footer" width="100%"/>
 
 </div>
